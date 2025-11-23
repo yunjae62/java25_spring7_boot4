@@ -1,0 +1,11 @@
+### createa person
+POST http://localhost:8080/person?name=jaeyun&age=5
+
+### get all person
+GET http://localhost:8080/person
+
+### get one person by id
+GET http://localhost:8080/person/1
+
+### get one person by name
+GET http://localhost:8080/person/name?name=jaeyun
